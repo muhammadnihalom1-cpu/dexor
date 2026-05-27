@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>Services | Dexor Agency - Premium Design & Dev Capabilities</title>
+  <meta name="description" content="Explore Dexor's premium services, including Website Design, UI/UX, Branding, Landing Pages, E-commerce, and Social Media Design. Custom visual weapons built for high conversion.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body class="light-theme">
+
+  <!-- Custom Glow Spotlight (Cursor Follower) -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-follower" id="customCursorFollower"></div>
+
+  <!-- Noise Texture Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="logoLink">
+        <img src="/assets/logo.png" alt="Dexor Agency Logo" class="logo-img">
+        <span class="logo-text">DEXOR</span>
+      </a>
+      
+      <nav class="nav" id="navBar">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+          <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="why.html" class="nav-link">Why Dexor</a></li>
+          <li class="nav-item"><a href="process.html" class="nav-link">Process</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm magnetic" id="btnHeaderContact">Book a Call</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+      <li><a href="projects.html" class="mobile-nav-link">Projects</a></li>
+      <li><a href="why.html" class="mobile-nav-link">Why Dexor</a></li>
+      <li><a href="process.html" class="mobile-nav-link">Process</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+      <li><a href="contact.html" class="btn btn-primary magnetic" id="mobBtnContact">Book a Call</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Subpage Hero Section -->
+    <section class="hero-section subpage-hero" id="hero">
+      <canvas id="heroParticles" class="particles-canvas"></canvas>
+      <div class="grid-overlay"></div>
+      
+      <div class="container subpage-hero-container">
+        <div class="hero-content text-center">
+          <div class="hero-badge reveal-fade">SERVICES & CAPABILITIES</div>
+          <h1 class="hero-title reveal-fade-up">
+            Bespoke Digital <span class="text-gradient">Weapons</span>
+          </h1>
+          <p class="hero-subtitle reveal-fade-up max-w-2xl mx-auto">
+            We design, build, and engineer high-end websites, design systems, and branding assets to position your business as an industry leader.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section class="services-section section-padding" id="services" style="padding-top: 0;">
+      <div class="container">
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="9" y1="9" x2="21" y2="9"></line><line x1="9" y1="15" x2="21" y2="15"></line></svg>
+            </div>
+            <h3 class="service-card-title">Website Design</h3>
+            <p class="service-card-desc">Bespoke digital layouts engineered with clean typography and precise spacing to deliver a confidence-driven web presence.</p>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line></svg>
+            </div>
+            <h3 class="service-card-title">UI/UX Design</h3>
+            <p class="service-card-desc">Immersive product design and interactive visual architectures built with modern user journey mapping and elite aesthetics.</p>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3 class="service-card-title">Branding</h3>
+            <p class="service-card-desc">High-end brand assets, style guides, logo suites, and design systems designed to position your company as an industry leader.</p>
+          </div>
+          
+          <!-- Card 4 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <h3 class="service-card-title">Landing Pages</h3>
+            <p class="service-card-desc">Highly optimized single-page conversion funnels combining persuasive messaging structure with lightning-fast load times.</p>
+          </div>
+          
+          <!-- Card 5 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </div>
+            <h3 class="service-card-title">E-commerce</h3>
+            <p class="service-card-desc">Bespoke store setups and custom headless checkouts designed to make purchasing seamless and keep conversion rates high.</p>
+          </div>
+          
+          <!-- Card 6 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </div>
+            <h3 class="service-card-title">Social Media Design</h3>
+            <p class="service-card-desc">Sleek content templates, aesthetic assets, and visual campaign grids designed to command attention on crowded timelines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design Philosophy Section -->
+    <section class="philosophy-section section-padding" style="background-color: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+      <div class="container">
+        <div class="section-header center-align">
+          <span class="section-tag">OUR PHILOSOPHY</span>
+          <h2 class="section-title">How We Code & Design</h2>
+          <p class="section-desc max-w-2xl mx-auto">We combine design systems, conversion strategy, and native code performance to build digital weapons that scale.</p>
+        </div>
+
+        <div class="pillars-grid" style="margin-top: 4rem;">
+          <div class="pillar-card reveal-fade-up">
+            <h4 class="pillar-title">1. Spacing & Proportion</h4>
+            <p class="pillar-desc">We follow strict horizontal and vertical spacing guidelines. This makes interfaces feel calm, scannable, and extremely confident.</p>
+          </div>
+          <div class="pillar-card reveal-fade-up">
+            <h4 class="pillar-title">2. Typographic Polish</h4>
+            <p class="pillar-desc">Using modern display fonts alongside clean, neutral body styles guarantees readability and establishes a strong hierarchy of information.</p>
+          </div>
+          <div class="pillar-card reveal-fade-up">
+            <h4 class="pillar-title">3. Fluid Native Motion</h4>
+            <p class="pillar-desc">Animations must support usability. We write lightweight micro-interactions using native JavaScript and hardware-accelerated CSS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="faq-section section-padding">
+      <div class="container" style="max-width: 800px; margin: 0 auto;">
+        <div class="section-header center-align">
+          <span class="section-tag">COMMON INQUIRIES</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list" style="margin-top: 4rem; display: flex; flex-direction: column; gap: 2rem;">
+          <div class="faq-item reveal-fade-up" style="border-bottom: 1px solid var(--color-border); padding-bottom: 1.5rem;">
+            <h4 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 0.75rem; color: #121214; font-family: var(--font-display);">Do you use templates?</h4>
+            <p style="color: var(--color-text-secondary); line-height: 1.6; font-size: 0.95rem;">Never. Every pixel is customized in Figma and hand-coded in clean HTML, CSS, and JS. This ensures your brand looks unique and achieves 100/100 performance scores.</p>
+          </div>
+          <div class="faq-item reveal-fade-up" style="border-bottom: 1px solid var(--color-border); padding-bottom: 1.5rem;">
+            <h4 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 0.75rem; color: #121214; font-family: var(--font-display);">How long does development take?</h4>
+            <p style="color: var(--color-text-secondary); line-height: 1.6; font-size: 0.95rem;">Our typical pipeline runs between 14 to 30 days depending on scope. We provide rapid iterative updates so you see progress in real time.</p>
+          </div>
+          <div class="faq-item reveal-fade-up" style="border-bottom: 1px solid var(--color-border); padding-bottom: 1.5rem;">
+            <h4 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 0.75rem; color: #121214; font-family: var(--font-display);">What platforms do you support?</h4>
+            <p style="color: var(--color-text-secondary); line-height: 1.6; font-size: 0.95rem;">We build custom high-performance static websites, headless Shopify/WooCommerce setups, and frontend dashboard applications using clean, modern frameworks.</p>
+          </div>
+        </div>
+
+        <div class="text-center reveal-fade-up" style="margin-top: 6rem;">
+          <a href="contact.html" class="btn btn-primary magnetic">Start a Project With Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-link">
+          <img src="/assets/logo.png" alt="Dexor Agency Logo" class="logo-img">
+          <span class="logo-text">DEXOR</span>
+        </a>
+        <p class="footer-desc">Curating premium websites, design systems, and digital experiences that convert.</p>
+      </div>
+      
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/dexor.agency/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="mailto:hello@dexor.in">Email Us</a></li>
+            <li><a href="https://behance.net" target="_blank" rel="noopener noreferrer">Behance</a></li>
+            <li><a href="https://wa.me/910000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; <span id="currentYear">2026</span> Dexor Agency. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/dexor.agency/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

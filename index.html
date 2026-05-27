@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>Dexor Agency | Premium Creative Web Design & Branding Studio</title>
+  <meta name="description" content="Dexor creates premium websites, brand systems, and digital experiences designed to make businesses look elite. We build websites that actually convert.">
+  <meta name="keywords" content="Dexor, Dexor Agency, Creative Studio, Web Design Agency, UI/UX Design, Branding, Awwwards, Premium Websites, SaaS Design">
+  <meta name="author" content="Dexor Agency">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dexor.in/">
+  <meta property="og:title" content="Dexor Agency | Premium Creative Web Design & Branding Studio">
+  <meta property="og:description" content="Dexor creates premium websites, brand systems, and digital experiences designed to make businesses look elite.">
+  <meta property="og:image" content="/assets/portfolio_1.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://dexor.in/">
+  <meta property="twitter:title" content="Dexor Agency | Premium Creative Web Design & Branding Studio">
+  <meta property="twitter:description" content="Dexor creates premium websites, brand systems, and digital experiences designed to make businesses look elite.">
+  <meta property="twitter:image" content="/assets/portfolio_1.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body class="light-theme">
+
+  <!-- Custom Glow Spotlight (Cursor Follower) -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-follower" id="customCursorFollower"></div>
+
+  <!-- Noise Texture Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link" id="logoLink">
+        <img src="/assets/logo.png" alt="Dexor Agency Logo" class="logo-img">
+        <span class="logo-text">DEXOR</span>
+      </a>
+      
+      <nav class="nav" id="navBar">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="why.html" class="nav-link">Why Dexor</a></li>
+          <li class="nav-item"><a href="process.html" class="nav-link">Process</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm magnetic" id="btnHeaderContact">Book a Call</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+      <li><a href="projects.html" class="mobile-nav-link">Projects</a></li>
+      <li><a href="why.html" class="mobile-nav-link">Why Dexor</a></li>
+      <li><a href="process.html" class="mobile-nav-link">Process</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+      <li><a href="contact.html" class="btn btn-primary magnetic" id="mobBtnContact">Book a Call</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <canvas id="heroParticles" class="particles-canvas"></canvas>
+      <div class="grid-overlay"></div>
+      
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge reveal-fade">CREATIVE DIGITAL AGENCY</div>
+          <h1 class="hero-title reveal-fade-up">
+            We Build Websites <br>That Actually <span class="text-gradient">Convert</span>
+          </h1>
+          <p class="hero-subtitle reveal-fade-up">
+            Dexor creates premium websites, brand systems, and digital experiences designed to make businesses look elite.
+          </p>
+          <div class="hero-buttons reveal-fade-up">
+            <a href="contact.html" class="btn btn-primary magnetic" id="btnHeroContact">Book a Call</a>
+            <a href="projects.html" class="btn btn-secondary magnetic" id="btnHeroWork">View Projects</a>
+          </div>
+        </div>
+        
+        <div class="hero-mockup-wrapper reveal-fade-up">
+          <div class="laptop-mockup">
+            <div class="laptop-screen">
+              <img src="/assets/portfolio_1.png" alt="Dexor Website Preview" class="laptop-screen-content active" id="screenImg1">
+              <img src="/assets/portfolio_2.png" alt="Dexor Website Preview" class="laptop-screen-content" id="screenImg2">
+              <img src="/assets/portfolio_3.png" alt="Dexor Website Preview" class="laptop-screen-content" id="screenImg3">
+              <div class="laptop-screen-glow"></div>
+            </div>
+            <div class="laptop-base"></div>
+          </div>
+          
+          <!-- Floating 3D Previews -->
+          <div class="floating-preview floating-1">
+            <img src="/assets/portfolio_2.png" alt="Floating UI Element">
+          </div>
+          <div class="floating-preview floating-2">
+            <img src="/assets/portfolio_3.png" alt="Floating UI Element">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+      <div class="container">
+        <h2 class="trust-title">Trusted by startups, creators, and modern businesses</h2>
+        <div class="marquee">
+          <div class="marquee-content">
+            <span class="marquee-logo"><span class="logo-dot"></span>AETHER</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>NEXUS</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>NEUROLYTIX</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>VELOUR</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>OBSIDIAN</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>FORMALABS</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>KINETIC</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>AETHER</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>NEXUS</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>NEUROLYTIX</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>VELOUR</span>
+            <span class="marquee-logo"><span class="logo-dot"></span>OBSIDIAN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CAPABILITIES</span>
+          <h2 class="section-title">What We Do Best</h2>
+          <p class="section-desc">We design and engineer bespoke digital platforms that scale brands, drive user conversion, and deliver premium aesthetics.</p>
+        </div>
+        
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="9" y1="9" x2="21" y2="9"></line><line x1="9" y1="15" x2="21" y2="15"></line></svg>
+            </div>
+            <h3 class="service-card-title">Website Design</h3>
+            <p class="service-card-desc">Bespoke digital layouts engineered with clean typography and precise spacing to deliver a confidence-driven web presence.</p>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line></svg>
+            </div>
+            <h3 class="service-card-title">UI/UX Design</h3>
+            <p class="service-card-desc">Immersive product design and interactive visual architectures built with modern user journey mapping and elite aesthetics.</p>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="service-card reveal-fade-up">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3 class="service-card-title">Branding</h3>
+            <p class="service-card-desc">High-end brand assets, style guides, logo suites, and design systems designed to position your company as an industry leader.</p>
+          </div>
+        </div>
+
+        <div class="text-center reveal-fade-up" style="margin-top: 5rem;">
+          <a href="services.html" class="btn btn-secondary magnetic">Explore All Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="work-section section-padding" id="work">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SELECTED WORK</span>
+          <h2 class="section-title">Cinematic Creations</h2>
+          <p class="section-desc">A selection of premium digital platforms we've built, optimized for maximum conversion and aesthetics.</p>
+        </div>
+        
+        <div class="projects-list">
+          <!-- Project 1 -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-media">
+              <img src="/assets/portfolio_1.png" alt="AETHEL Luxury Brand Website">
+              <div class="project-overlay">
+                <div class="project-overlay-glow"></div>
+                <a href="contact.html" class="btn btn-primary magnetic btn-sm">Start Project</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">LUXURY BRAND WEBSITES</span>
+                <span class="project-metric">+40% Client Inquiries</span>
+              </div>
+              <h3 class="project-title">AETHEL Distinction</h3>
+              <p class="project-description">Minimalist e-commerce presentation with custom fluid layouts and premium product visualizers.</p>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-media">
+              <img src="/assets/portfolio_2.png" alt="NEUROLYTIX AI Startup Dashboard">
+              <div class="project-overlay">
+                <div class="project-overlay-glow"></div>
+                <a href="contact.html" class="btn btn-primary magnetic btn-sm">Start Project</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">AI STARTUP DASHBOARDS</span>
+                <span class="project-metric">99.98% System Uptime</span>
+              </div>
+              <h3 class="project-title">NEUROLYTIX Analytics</h3>
+              <p class="project-description">A futuristic SaaS dashboard featuring responsive glowing visual data grids and model parameters.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center reveal-fade-up" style="margin-top: 5rem;">
+          <a href="projects.html" class="btn btn-secondary magnetic">View All Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Dexor Section -->
+    <section class="why-section section-padding" id="why">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">WHY DEXOR</span>
+          <h2 class="section-title">Built for Performance</h2>
+          <p class="section-desc">We do not build simple templates. We build custom visual weapons that help your brand look elite and dominate the search index.</p>
+        </div>
+        
+        <div class="stats-grid">
+          <!-- Stat 1 -->
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number"><span class="counter" data-target="14">0</span>d</h3>
+            <p class="stat-label">Fast Delivery</p>
+            <p class="stat-desc">From initial creative strategy to public launch, we optimize work cycles to build faster.</p>
+          </div>
+          <!-- Stat 2 -->
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number"><span class="counter" data-target="100">0</span>%</h3>
+            <p class="stat-label">Bespoke Design Systems</p>
+            <p class="stat-desc">We construct unique layouts and responsive modules from scratch — no boilerplate code.</p>
+          </div>
+          <!-- Stat 3 -->
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number"><span class="counter" data-target="100">0</span></h3>
+            <p class="stat-label">Mobile Optimized</p>
+            <p class="stat-desc">Elite scoring on Google PageSpeed Insights. Speed, responsiveness, and fluid operation.</p>
+          </div>
+          <!-- Stat 4 -->
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number">+<span class="counter" data-target="180">0</span>%</h3>
+            <p class="stat-label">Conversion Focused</p>
+            <p class="stat-desc">Strategically planned wireframes designed to capture and hold user attention longer.</p>
+          </div>
+        </div>
+
+        <div class="text-center reveal-fade-up" style="margin-top: 5rem;">
+          <a href="why.html" class="btn btn-secondary magnetic">Learn More About Us</a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Testimonials Section -->
+    <section class="testimonial-section section-padding">
+      <div class="container">
+        <div class="section-header center-align">
+          <span class="section-tag">TESTIMONIALS</span>
+          <h2 class="section-title">What Our Clients Say</h2>
+        </div>
+        
+        <div class="testimonials-slider" id="testimonialSlider">
+          <div class="testimonials-track" id="testimonialTrack">
+            <!-- Card 1 -->
+            <div class="testimonial-card glass-card">
+              <div class="client-rating">★★★★★</div>
+              <p class="client-quote">"Dexor transformed our web presence completely. Their eye for sleek dark design and micro-interactions gave us a site that immediately positioned us as category leaders."</p>
+              <div class="client-meta">
+                <h4>David Chen</h4>
+                <p>CTO, Neurolytix AI</p>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="testimonial-card glass-card">
+              <div class="client-rating">★★★★★</div>
+              <p class="client-quote">"Outstanding execution. The performance scores of our new Shopify site are at 100 on mobile. Our conversion rate increased by 22% within the first month of launch."</p>
+              <div class="client-meta">
+                <h4>Sophia Reynolds</h4>
+                <p>Founder, Velour</p>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="testimonial-card glass-card">
+              <div class="client-rating">★★★★★</div>
+              <p class="client-quote">"They don't build generic corporate sites. They build absolute masterpieces. The attention to spacing, transitions, and typography is second to none."</p>
+              <div class="client-meta">
+                <h4>Marcus Aurelius</h4>
+                <p>Owner, The Obsidian Room</p>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="testimonial-card glass-card">
+              <div class="client-rating">★★★★★</div>
+              <p class="client-quote">"Working with Dexor was transparent and incredibly fast. They delivered our SaaS homepage in 14 days, and the design blew our investors away."</p>
+              <div class="client-meta">
+                <h4>Elena Rostova</h4>
+                <p>Co-Founder, Nexus</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="slider-controls">
+            <button class="slider-btn prev-btn" id="prevTestimonial" aria-label="Previous Testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            </button>
+            <button class="slider-btn next-btn" id="nextTestimonial" aria-label="Next Testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner Section -->
+    <section class="contact-section section-padding" id="contact" style="text-align: center; background: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+      <div class="contact-mesh-glow"></div>
+      
+      <div class="container" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; align-items: center;">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2 class="contact-title text-gradient" style="margin-bottom: 2rem; font-size: clamp(2.5rem, 5vw, 4rem); font-family: var(--font-display); line-height: 1.1; font-weight: 700; text-align: center;">Your Brand Looks Cheap Until Your Website Doesn’t.</h2>
+        <p class="contact-desc" style="max-width: 600px; margin: 0 auto 3rem auto; font-size: 1.15rem; color: var(--color-text-secondary); line-height: 1.6; text-align: center;">Ready to scale your business online with a premium, conversion-focused digital presence? Let's talk.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg magnetic" style="padding: 1.25rem 3rem; font-size: 1.1rem; border-radius: 4px;">Book a Strategy Call</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-link">
+          <img src="/assets/logo.png" alt="Dexor Agency Logo" class="logo-img">
+          <span class="logo-text">DEXOR</span>
+        </a>
+        <p class="footer-desc">Curating premium websites, design systems, and digital experiences that convert.</p>
+      </div>
+      
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-title">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/dexor.agency/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="mailto:hello@dexor.in">Email Us</a></li>
+            <li><a href="https://behance.net" target="_blank" rel="noopener noreferrer">Behance</a></li>
+            <li><a href="https://wa.me/910000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; <span id="currentYear">2026</span> Dexor Agency. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/dexor.agency/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
