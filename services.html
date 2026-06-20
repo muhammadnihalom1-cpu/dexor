@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- SEO Tags -->
-  <title>Services | Dexor Agency - Premium Design & Dev Capabilities</title>
-  <meta name="description" content="Explore Dexor's premium services, including Website Design, UI/UX, Branding, Landing Pages, E-commerce, and Social Media Design. Custom visual weapons built for high conversion.">
-  
+  <title>Services & Work | Dexor Agency - Premium Design, Dev & Portfolio</title>
+  <meta name="description" content="Explore Dexor's full service offering — Website Design, UI/UX, Branding, Landing Pages, E-commerce, Social Media — plus our curated portfolio of premium digital platforms.">
+  <meta name="keywords" content="Dexor services, web design, UI/UX, branding, portfolio, projects, case studies">
+  <meta name="author" content="Dexor Agency">
+
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="/assets/logo.png">
 
@@ -15,20 +17,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
+
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="/index.css">
 </head>
 <body class="light-theme">
 
-  <!-- Custom Glow Spotlight (Cursor Follower) -->
+  <!-- Custom Glow Spotlight -->
   <div class="cursor-glow" id="cursorGlow"></div>
-
-  <!-- Custom Interactive Cursor -->
   <div class="custom-cursor" id="customCursor"></div>
   <div class="custom-cursor-follower" id="customCursorFollower"></div>
-
-  <!-- Noise Texture Overlay -->
   <div class="noise-overlay"></div>
 
   <!-- Header / Navigation -->
@@ -38,14 +36,13 @@
         <img src="/assets/logo.png" alt="Dexor Agency Logo" class="logo-img">
         <span class="logo-text">DEXOR</span>
       </a>
-      
+
       <nav class="nav" id="navBar">
         <ul class="nav-list">
           <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
           <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
-          <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
           <li class="nav-item"><a href="why.html" class="nav-link">Why Dexor</a></li>
-          <li class="nav-item"><a href="process.html" class="nav-link">Process</a></li>
+          <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
           <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -53,49 +50,57 @@
       <div class="header-actions">
         <a href="contact.html" class="btn btn-primary btn-sm magnetic" id="btnHeaderContact">Book a Call</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Overlay Menu -->
+  <!-- Mobile Menu -->
   <div class="mobile-menu" id="mobileMenu">
     <ul class="mobile-nav-list">
       <li><a href="index.html" class="mobile-nav-link">Home</a></li>
       <li><a href="services.html" class="mobile-nav-link">Services</a></li>
-      <li><a href="projects.html" class="mobile-nav-link">Projects</a></li>
       <li><a href="why.html" class="mobile-nav-link">Why Dexor</a></li>
-      <li><a href="process.html" class="mobile-nav-link">Process</a></li>
+      <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
       <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
       <li><a href="contact.html" class="btn btn-primary magnetic" id="mobBtnContact">Book a Call</a></li>
     </ul>
   </div>
 
   <main>
-    <!-- Subpage Hero Section -->
+    <!-- Hero -->
     <section class="hero-section subpage-hero" id="hero">
       <canvas id="heroParticles" class="particles-canvas"></canvas>
       <div class="grid-overlay"></div>
-      
       <div class="container subpage-hero-container">
         <div class="hero-content text-center">
-          <div class="hero-badge reveal-fade">SERVICES & CAPABILITIES</div>
+          <div class="hero-badge reveal-fade">SERVICES & PORTFOLIO</div>
           <h1 class="hero-title reveal-fade-up">
-            Bespoke Digital <span class="text-gradient">Weapons</span>
+            What We Build &amp; <span class="text-gradient">Who We've Built For</span>
           </h1>
           <p class="hero-subtitle reveal-fade-up max-w-2xl mx-auto">
-            We design, build, and engineer high-end websites, design systems, and branding assets to position your business as an industry leader.
+            From bespoke websites to full branding systems — explore every service we offer and see the real results we've delivered.
           </p>
+          <div class="hero-buttons reveal-fade-up" style="justify-content: center;">
+            <a href="#services" class="btn btn-secondary magnetic">Our Services</a>
+            <a href="#work" class="btn btn-primary magnetic">View Projects</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Services Grid Section -->
+    <!-- ═══════════════════════════════════════════════════════════
+         PART 1 — SERVICES
+    ═══════════════════════════════════════════════════════════ -->
     <section class="services-section section-padding" id="services" style="padding-top: 0;">
       <div class="container">
+        <div class="section-header center-align">
+          <span class="section-tag">CAPABILITIES</span>
+          <h2 class="section-title">What We Do Best</h2>
+          <p class="section-desc">We design and engineer bespoke digital platforms that scale brands, drive user conversion, and deliver premium aesthetics.</p>
+        </div>
+
         <div class="services-grid">
           <!-- Card 1 -->
           <div class="service-card reveal-fade-up">
@@ -105,7 +110,6 @@
             <h3 class="service-card-title">Website Design</h3>
             <p class="service-card-desc">Bespoke digital layouts engineered with clean typography and precise spacing to deliver a confidence-driven web presence.</p>
           </div>
-          
           <!-- Card 2 -->
           <div class="service-card reveal-fade-up">
             <div class="service-icon">
@@ -114,7 +118,6 @@
             <h3 class="service-card-title">UI/UX Design</h3>
             <p class="service-card-desc">Immersive product design and interactive visual architectures built with modern user journey mapping and elite aesthetics.</p>
           </div>
-          
           <!-- Card 3 -->
           <div class="service-card reveal-fade-up">
             <div class="service-icon">
@@ -123,16 +126,14 @@
             <h3 class="service-card-title">Branding</h3>
             <p class="service-card-desc">High-end brand assets, style guides, logo suites, and design systems designed to position your company as an industry leader.</p>
           </div>
-          
           <!-- Card 4 -->
           <div class="service-card reveal-fade-up">
             <div class="service-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
             </div>
             <h3 class="service-card-title">Landing Pages</h3>
             <p class="service-card-desc">Highly optimized single-page conversion funnels combining persuasive messaging structure with lightning-fast load times.</p>
           </div>
-          
           <!-- Card 5 -->
           <div class="service-card reveal-fade-up">
             <div class="service-icon">
@@ -141,7 +142,6 @@
             <h3 class="service-card-title">E-commerce</h3>
             <p class="service-card-desc">Bespoke store setups and custom headless checkouts designed to make purchasing seamless and keep conversion rates high.</p>
           </div>
-          
           <!-- Card 6 -->
           <div class="service-card reveal-fade-up">
             <div class="service-icon">
@@ -154,7 +154,7 @@
       </div>
     </section>
 
-    <!-- Design Philosophy Section -->
+    <!-- Design Philosophy -->
     <section class="philosophy-section section-padding" style="background-color: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
       <div class="container">
         <div class="section-header center-align">
@@ -162,7 +162,6 @@
           <h2 class="section-title">How We Code & Design</h2>
           <p class="section-desc max-w-2xl mx-auto">We combine design systems, conversion strategy, and native code performance to build digital weapons that scale.</p>
         </div>
-
         <div class="pillars-grid" style="margin-top: 4rem;">
           <div class="pillar-card reveal-fade-up">
             <h4 class="pillar-title">1. Spacing & Proportion</h4>
@@ -180,14 +179,156 @@
       </div>
     </section>
 
-    <!-- FAQs Section -->
+    <!-- ═══════════════════════════════════════════════════════════
+         PART 2 — PROJECTS
+    ═══════════════════════════════════════════════════════════ -->
+    <section class="work-section section-padding" id="work">
+      <div class="container">
+        <div class="section-header center-align">
+          <span class="section-tag">SELECTED WORK</span>
+          <h2 class="section-title">Cinematic Creations</h2>
+          <p class="section-desc">A selection of premium digital platforms we've built, optimized for maximum conversion and aesthetics.</p>
+        </div>
+
+        <div class="projects-list">
+          <!-- Project 1 -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-media">
+              <img src="/assets/portfolio_1.png" alt="AETHEL Luxury Brand Website" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-glow"></div>
+                <a href="contact.html" class="btn btn-primary magnetic btn-sm">Start Project</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">LUXURY BRAND WEBSITES</span>
+                <span class="project-metric">+40% Client Inquiries</span>
+              </div>
+              <h3 class="project-title">AETHEL Distinction</h3>
+              <p class="project-description">Minimalist e-commerce presentation with custom fluid layouts and premium product visualizers.</p>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-media">
+              <img src="/assets/portfolio_2.png" alt="NEUROLYTIX AI Startup Dashboard" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-glow"></div>
+                <a href="contact.html" class="btn btn-primary magnetic btn-sm">Start Project</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">AI STARTUP DASHBOARDS</span>
+                <span class="project-metric">99.98% System Uptime</span>
+              </div>
+              <h3 class="project-title">NEUROLYTIX Analytics</h3>
+              <p class="project-description">A futuristic SaaS dashboard featuring responsive glowing visual data grids and model parameters.</p>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-media">
+              <img src="/assets/portfolio_3.png" alt="VELOUR Fashion Ecommerce" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-glow"></div>
+                <a href="contact.html" class="btn btn-primary magnetic btn-sm">Start Project</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">FASHION ECOMMERCE</span>
+                <span class="project-metric">+22% Cart Conversions</span>
+              </div>
+              <h3 class="project-title">VELOUR Storefront</h3>
+              <p class="project-description">High-performance custom storefront utilizing headless design patterns and elegant editorial style.</p>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-media">
+              <img src="/assets/portfolio_4.png" alt="OBSIDIAN Luxury Restaurant Landing Page" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-glow"></div>
+                <a href="contact.html" class="btn btn-primary magnetic btn-sm">Start Project</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">RESTAURANT LANDING PAGES</span>
+                <span class="project-metric">+180% Table Bookings</span>
+              </div>
+              <h3 class="project-title">The OBSIDIAN Room</h3>
+              <p class="project-description">A dark, atmospheric dining landing page that balances food photography with booking workflows.</p>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-media">
+              <img src="/assets/portfolio_5.png" alt="NEXUS SaaS Landing Page" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-glow"></div>
+                <a href="contact.html" class="btn btn-primary magnetic btn-sm">Start Project</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">MODERN SAAS HOMEPAGES</span>
+                <span class="project-metric">3.12% CTR Conversion</span>
+              </div>
+              <h3 class="project-title">NEXUS Dashboard Platform</h3>
+              <p class="project-description">Sleek SaaS product page detailing analytical metrics with customized charts and glowing widgets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Metrics -->
+    <section class="metrics-grid-section section-padding" style="background-color: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+      <div class="container">
+        <div class="section-header center-align">
+          <span class="section-tag">SUCCESS METRICS</span>
+          <h2 class="section-title">Measurable Growth</h2>
+          <p class="section-desc max-w-2xl mx-auto">We do not just construct pretty pixels. We design architectures that impact key business metrics.</p>
+        </div>
+        <div class="stats-grid" style="margin-top: 4rem;">
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number">+40%</h3>
+            <p class="stat-label">Inquiry Growth</p>
+            <p class="stat-desc">Calculated across luxury retail client portals after establishing clean spacing guides.</p>
+          </div>
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number">99%</h3>
+            <p class="stat-label">PageSpeed Score</p>
+            <p class="stat-desc">Native CSS, zero heavy JS frame plugins, and fully compressed asset packages.</p>
+          </div>
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number">+22%</h3>
+            <p class="stat-label">Cart Conversion</p>
+            <p class="stat-desc">Observed on high-contrast headless Shopify checkout integrations.</p>
+          </div>
+          <div class="stat-card reveal-fade-up">
+            <h3 class="stat-number">180%</h3>
+            <p class="stat-label">Booking Conversions</p>
+            <p class="stat-desc">Achieved via smooth reservation widgets and professional visual triggers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
     <section class="faq-section section-padding">
       <div class="container" style="max-width: 800px; margin: 0 auto;">
         <div class="section-header center-align">
           <span class="section-tag">COMMON INQUIRIES</span>
           <h2 class="section-title">Frequently Asked Questions</h2>
         </div>
-
         <div class="faq-list" style="margin-top: 4rem; display: flex; flex-direction: column; gap: 2rem;">
           <div class="faq-item reveal-fade-up" style="border-bottom: 1px solid var(--color-border); padding-bottom: 1.5rem;">
             <h4 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 0.75rem; color: #121214; font-family: var(--font-display);">Do you use templates?</h4>
@@ -202,7 +343,6 @@
             <p style="color: var(--color-text-secondary); line-height: 1.6; font-size: 0.95rem;">We build custom high-performance static websites, headless Shopify/WooCommerce setups, and frontend dashboard applications using clean, modern frameworks.</p>
           </div>
         </div>
-
         <div class="text-center reveal-fade-up" style="margin-top: 6rem;">
           <a href="contact.html" class="btn btn-primary magnetic">Start a Project With Us</a>
         </div>
@@ -220,18 +360,17 @@
         </a>
         <p class="footer-desc">Curating premium websites, design systems, and digital experiences that convert.</p>
       </div>
-      
       <div class="footer-links-grid">
         <div class="footer-col">
           <h4 class="footer-title">Navigation</h4>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="services.html">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
+            <li><a href="why.html">Why Dexor</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
-        
         <div class="footer-col">
           <h4 class="footer-title">Connect</h4>
           <ul class="footer-links">
@@ -242,7 +381,6 @@
         </div>
       </div>
     </div>
-    
     <div class="container footer-bottom">
       <p class="copyright">&copy; <span id="currentYear">2026</span> Dexor Agency. All rights reserved.</p>
       <div class="social-icons">
@@ -253,7 +391,6 @@
     </div>
   </footer>
 
-  <!-- Main JavaScript File -->
   <script type="module" src="/main.js"></script>
 </body>
 </html>
